@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for 22it018'
+define service ZUI_FILE_STORE_SD {
+  expose ZI_FILE_STORE as FileStore;
+}

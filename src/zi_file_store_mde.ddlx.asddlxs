@@ -1,0 +1,36 @@
+@Metadata.layer: #CORE
+@UI: {
+ headerInfo: { typeName: 'File',
+ typeNamePlural: 'Files',
+ title: { type: #STANDARD, value: 'FileName' } }
+}
+annotate view ZI_FILE_STORE with
+{
+ @UI.facet: [ { id: 'FileInfo',
+ purpose: #STANDARD,
+ type: #IDENTIFICATION_REFERENCE,
+ label: 'File Details',
+ position: 10 } ]
+ @UI: { lineItem: [ { position: 10, label: 'File ID' } ],
+ identification: [ { position: 10, label: 'File ID' } ] }
+ FileId;
+ @UI: { lineItem: [ { position: 20, label: 'File Name' } ],
+ identification: [ { position: 20, label: 'File Name' } ] }
+ FileName;
+ @UI: { lineItem: [ { position: 30, label: 'MIME Type' } ],
+ identification: [ { position: 30, label: 'MIME Type' } ],
+ hidden: true }
+ MimeType;
+ @UI: { lineItem: [ { position: 40, label: 'File Size (Bytes)' } ],
+ identification: [ { position: 40, label: 'File Size (Bytes)' } ] }
+ FileSize;
+ @UI: { lineItem: [ { position: 50, label: 'File Attachment' } ],
+ identification: [ { position: 50, label: 'File Attachment' } ] }
+ FileData;
+ @UI: { lineItem: [ { position: 60, label: 'Created By' } ],
+ identification: [ { position: 60, label: 'Created By' } ] }
+ CreatedBy;
+ @UI: { lineItem: [ { position: 70, label: 'Created At' } ],
+ identification: [ { position: 70, label: 'Created At' } ] }
+ CreatedAt;
+}

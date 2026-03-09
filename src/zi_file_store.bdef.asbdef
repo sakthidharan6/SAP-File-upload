@@ -1,0 +1,21 @@
+unmanaged implementation in class zbp_i_file_store unique;
+strict ( 2 );
+define behavior for ZI_FILE_STORE alias FileStore
+lock master
+authorization master ( instance )
+{
+ create;
+ update;
+ delete;
+ field ( readonly ) FileId, CreatedBy, CreatedAt;
+ mapping for zfile_store
+ {
+ FileId = file_id;
+ FileName = file_name;
+ MimeType = mime_type;
+ FileSize = file_size;
+ FileData = file_data;
+ CreatedBy = created_by;
+ CreatedAt = created_at;
+ }
+}
